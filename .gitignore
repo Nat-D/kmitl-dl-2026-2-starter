@@ -1,0 +1,29 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights the notebooks save (best.pt, part2.pt, ...): large, and made again by a run
+*.pt
+*.pth
+
+# What the notebooks download into data/ when they run. The small files the
+# repository holds (penguins.csv, fashion-mnist-64.npz, names.txt) stay tracked.
+data/FashionMNIST/
+data/flower_photos/
+data/flower_photos.tgz
+data/news.zip
+data/newsCorpora.csv
+data/sms.zip
+data/SMSSpamCollection
+data/shakespeare.txt
+data/readme*
